@@ -1,4 +1,4 @@
-### The "os" object defined in main.c
+### The "os" object defined in src/main.c
 
 ```javascript
 os.print(string); //Prints the string to stdout
