@@ -1,5 +1,7 @@
 ### The "os" object defined in src/main.c
 
+Every `path` in any argument listed here must be an absolute path or an error will show you which file is at fault
+
 ```javascript
 os.print(string); //Prints the string to stdout
 ```
