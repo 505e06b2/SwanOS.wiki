@@ -4,6 +4,7 @@ Every `path` in any argument listed here must be an absolute path or an error wi
 
 ```javascript
 os.print(string); //Prints the string to stdout
+os.sleep(number); //Sleeps the current thread for number of milliseconds (Secs * 1000)
 ```
 
 ```javascript
