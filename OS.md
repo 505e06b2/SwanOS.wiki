@@ -19,7 +19,8 @@ os.exists(path); //Returns either "file", "directory", or undefined, if the path
 ```
 
 ```javascript
-os.stdin(prompt); //Gets user input. If a prompt is specified, it displays it on the same line prior
+os.getline(prompt); //Gets user input. If a prompt is specified, it displays it on the same line prior
+os.getchar(); //Gets a character from stdin. `Doesn't seem to work if the tty/cmd.exe stdin is redirected?`
 ```
 
 ```javascript
